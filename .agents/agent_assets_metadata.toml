@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "y8OGJTvyM5tz5QLZ9Cexd"
+uri = "file://talabaty-android.tar.gz"
+type = "unspecified"
+title = "طلبيتي - Android Studio Project (Java + XML)"

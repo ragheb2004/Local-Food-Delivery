@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">طلبيتي</string>
+
+    <string name="splash_tagline">طلبيتك واصلة قبل ما تجوع 😋</string>
+
+    <string name="onboarding_title_1">جوعان؟ خلّيها علينا</string>
+    <string name="onboarding_desc_1">أحلى المطاعم بضغطة وحدة، توصّلك ع باب البيت ساخنة وطازة</string>
+    <string name="onboarding_title_2">عروض ما بتفوّت</string>
+    <string name="onboarding_desc_2">خصومات يوميّة وكوبونات حصرية لجيلنا، لأنك تستاهل الأحسن</string>
+    <string name="onboarding_title_3">توصيل بسرعة الضوء</string>
+    <string name="onboarding_desc_3">تابع طلبك لحظة بلحظة وانبسط بانتظار أكلتك المفضلة</string>
+    <string name="get_started">يلا نبدأ</string>
+    <string name="next">التالي</string>
+    <string name="skip">تخطّي</string>
+
+    <string name="hello_user">مرحبا يا نجم 👋</string>
+    <string name="delivery_to">التوصيل إلى</string>
+    <string name="my_address">شارع الحمرا، بيروت</string>
+    <string name="search_hint">دوّر على مطعم أو أكلة…</string>
+    <string name="categories">شو نفسك تاكل اليوم؟</string>
+    <string name="popular_now">المطاعم الترند 🔥</string>
+    <string name="see_all">شوف الكل</string>
+    <string name="free_delivery">توصيل مجاني</string>
+    <string name="min_order">أقل طلب</string>
+
+    <string name="cat_burger">برجر</string>
+    <string name="cat_pizza">بيتزا</string>
+    <string name="cat_sushi">سوشي</string>
+    <string name="cat_shawarma">شاورما</string>
+    <string name="cat_dessert">حلويات</string>
+    <string name="cat_coffee">قهوة</string>
+    <string name="cat_healthy">صحي</string>
+
+    <string name="menu">المنيو</string>
+    <string name="add_to_cart">أضف للسلة</string>
+    <string name="added">انضاف ✨</string>
+    <string name="rating">التقييم</string>
+    <string name="delivery_time">التوصيل</string>
+    <string name="minutes">دقيقة</string>
+    <string name="kilometer">كم</string>
+
+    <string name="my_cart">سلتي</string>
+    <string name="empty_cart_title">سلتك لسا فاضية</string>
+    <string name="empty_cart_desc">روح اختار شي يعجبك من المطاعم</string>
+    <string name="browse">صفّح المطاعم</string>
+    <string name="subtotal">المجموع</string>
+    <string name="delivery_fee">رسوم التوصيل</string>
+    <string name="total">الإجمالي</string>
+    <string name="checkout">اطلب هلق</string>
+    <string name="currency">ل.ل</string>
+
+    <string name="order_placed">طلبيتك بالطريق 🛵</string>
+    <string name="order_placed_desc">رح توصلك خلال 25 دقيقة، طوّل بالك شوي وحضّر جوعك</string>
+    <string name="back_home">رجوع للرئيسية</string>
+
+    <string name="tab_home">الرئيسية</string>
+    <string name="tab_search">بحث</string>
+    <string name="tab_orders">طلباتي</string>
+    <string name="tab_profile">حسابي</string>
+
+    <string name="qty">الكمية</string>
+    <string name="remove">حذف</string>
+</resources>
